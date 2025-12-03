@@ -1,7 +1,7 @@
 
   # Incident Reporting & Investigation
 
-  This is a code bundle for Incident Reporting & Investigation. The original project is available at https://www.figma.com/design/WjLa1ko6rXfaWMCak6AK0k/Incident-Reporting---Investigation.
+  This is a code bundle for Incident Reporting & Investigation. 
 
   ## Running the code
 
